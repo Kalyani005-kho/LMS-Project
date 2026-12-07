@@ -1,0 +1,95 @@
+http://localhost:5000/api/auth/login
+
+
+
+{
+    "email": "instructor@gmail.com",
+    "password": "instructor123"
+}
+
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYmQ0NjdhYjNkZGFjZjM4N2VlNzI1ZCIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzkwNzkwNTEyLCJleHAiOjE3OTA4NzY5MTJ9.zghCf9fK8WF_V9fcozfcBshEpTWQoTBhB0jMHhlL_tM
+
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYmQ0NjdhYjNkZGFjZjM4N2VlNzI1ZCIsInJvbGUiOiJpbnN0cnVjdG9yIiwiaWF0IjoxNzkwNzkwNTEyLCJleHAiOjE3OTA4NzY5MTJ9.zghCf9fK8WF_V9fcozfcBshEpTWQoTBhB0jMHhlL_tM
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYmI0YmFkODM2ZTRlMTYzYjdlNjE5MSIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzkwNzg4NTQ5LCJleHAiOjE3OTA4NzQ5NDl9.PBoNE90JdH8LKgIXkQsM1HJ3zsgvo9_6dukij4JoWA8  r
+
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYmI0MjM2YmFmZTQ3OWI1MWI3NTQ5YiIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc5MDc5MTcyMCwiZXhwIjoxNzkwODc4MTIwfQ.rcK5EHoFu3M0nUTQt2fPLiwUXMJN74Du645dt13tDzU   a
+
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhYmE3YWNiMDMzM2U2MDAwYThjNDE3OCIsInJvbGUiOiJzdHVkZW50IiwiaWF0IjoxNzkwNzkyNTEwLCJleHAiOjE3OTA4Nzg5MTB9.mUXV1DZ8M-5JN_rtWpiyZ8mhOdRWSSZCkU3XbEXPvaw  k
+
+
+
+
+Perfect. We found the Python enrollment ID:
+
+6ac32a71dc9e5f7d163ca7ac
+
+And Python is currently at 50% / not completed.
+
+Next single step
+
+In Postman, send:
+
+PUT http://localhost:5000/api/progress/6ac32a71dc9e5f7d163ca7ac
+
+Authorization → Bearer Token → Kalyani's token.
+
+Body → raw → JSON:
+
+{
+  "progress": 100
+}
+
+Send it and tell me the response you get.
+
+donr
+
+Great. ✅
+
+Now go to:
+
+Dashboard → My Progress → Refresh
+
+Check Python Programming.
+
+It should now show:
+
+Course Progress: 100%
+Status: Course Completed
+
+Tell me what it shows.
+
+yrd
+
+Yes 😄 — if you meant “yes”, then Python is now completed at 100%.
+
+Next single step
+
+Generate the Python Programming certificate.
+
+In Postman:
+
+POST
+
+http://localhost:5000/api/certificates
+
+Authorization → Bearer Token → Kalyani's token.
+
+Body → raw → JSON:
+
+{
+  "courseId": "6ac09d1015faf30672a353ee"
+}
+
+Send it and tell me done.
